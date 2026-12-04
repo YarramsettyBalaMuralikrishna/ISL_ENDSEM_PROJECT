@@ -1,0 +1,12 @@
+{
+  "loaded_parameter_count": 2052600832,
+  "trainable_parameter_count": 0,
+  "trainable_percentage": 0.0,
+  "model_memory_bytes": 2421765456,
+  "model_memory_MB": 2421.765456,
+  "model_memory_GB": 2.2554448395967484,
+  "adapter_size_bytes": 90282782,
+  "adapter_size_MB": 90.282782,
+  "adapter_under_100MB": true,
+  "sequential_split_verified": true
+}

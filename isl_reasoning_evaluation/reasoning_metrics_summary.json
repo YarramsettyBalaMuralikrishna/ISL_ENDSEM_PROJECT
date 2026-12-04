@@ -1,0 +1,15 @@
+{
+  "test_frames_matched": 150,
+  "valid_answer_pairs": 150,
+  "BLEU": {
+    "BLEU-1": 0.6508747677829646,
+    "BLEU-2": 0.5742326918320272,
+    "BLEU-4": 0.4547840393767026
+  },
+  "ROUGE": {
+    "ROUGE-1": 0.7098548187909126,
+    "ROUGE-2": 0.5636603267621304,
+    "ROUGE-L": 0.6410881761395011
+  },
+  "evaluation_note": "Teacher query_response is treated as the reference and student query as the hypothesis. BLEU uses lowercase whitespace tokenization; ROUGE uses stemming. These are text-overlap metrics, not direct reasoning correctness scores."
+}

@@ -1,0 +1,1052 @@
+[
+  {
+    "video_id": "00313a01-725ddf3a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-725ddf3a.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.677241093620547,
+    "student_description": "The image shows a nighttime city street intersection with multiple lanes of traffic. A police car is stopped at a red light, positioned in the foreground on the right side of the image. Several other vehicles are visible ahead, including a bus and a taxi. The street signs indicate that this is an intersection where Broadway intersects another street. The overall scene suggests a typical urban night-time traffic scenario with various modes of transportation present."
+  },
+  {
+    "video_id": "00313a01-725ddf3a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-725ddf3a.mov",
+    "frame_index": 402,
+    "timestamp_sec": 13.354482187241095,
+    "student_description": "The image shows a nighttime urban street scene with multiple cars parked along the sides of the road. The road is illuminated by streetlights, and there are no visible pedestrians or other vehicles in the immediate vicinity. The street appears to be relatively quiet at this time of night."
+  },
+  {
+    "video_id": "00313a01-725ddf3a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-725ddf3a.mov",
+    "frame_index": 603,
+    "timestamp_sec": 20.03172328086164,
+    "student_description": "The image shows a nighttime urban street scene with multiple lanes of traffic. The road is illuminated by streetlights, and there are no visible pedestrians or cyclists in the immediate vicinity. The traffic lights at the intersection are green, indicating that vehicles can proceed through the intersection safely. There are no other vehicles immediately ahead, suggesting a clear path for the vehicle from which the photo was taken. The overall traffic situation appears calm and orderly."
+  },
+  {
+    "video_id": "00313a01-725ddf3a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-725ddf3a.mov",
+    "frame_index": 804,
+    "timestamp_sec": 26.70896437448219,
+    "student_description": "The image shows a nighttime urban street scene with multiple vehicles. A yellow taxi is parked on the right side of the road, while several cars are stopped at a red traffic light ahead. The street is illuminated by streetlights and the headlights of the vehicles. There are no pedestrians visible in the image. The overall traffic appears to be moving slowly due to the red light."
+  },
+  {
+    "video_id": "00313a01-725ddf3a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-725ddf3a.mov",
+    "frame_index": 1005,
+    "timestamp_sec": 33.38620546810274,
+    "student_description": "The image shows a nighttime urban street scene with multiple lanes of traffic. The road is illuminated by streetlights, and there are several vehicles visible ahead, including cars and possibly a bus. The traffic lights are red, indicating that vehicles must stop at this intersection. There are no pedestrians visible in the immediate area. The overall traffic appears to be moving slowly, likely due to the red light."
+  },
+  {
+    "video_id": "00313a01-97de1f42",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-97de1f42.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.688381502890174,
+    "student_description": "The image shows a nighttime urban street scene with multiple lanes of traffic. The road is wet, indicating recent rain. There are several cars ahead, including a white sedan and a dark-colored vehicle further down the road. A cyclist is visible on the left side of the image, riding along the sidewalk. Pedestrians are present near the crosswalks, with one person walking across the intersection in the distance. The traffic lights are visible at various points along the street, showing red signals for vehicles. The overall traffic appears to be moving slowly, likely due to the wet conditions."
+  },
+  {
+    "video_id": "00313a01-97de1f42",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-97de1f42.mov",
+    "frame_index": 403,
+    "timestamp_sec": 13.410038535645473,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. Several cars are parked along the sides of the road, and there is a line of vehicles ahead, including a blue sedan and a white SUV. The road appears to be well-lit by streetlights, and there are no immediate signs of congestion or accidents. The driver's view includes the front windshield and part of the dashboard, but no other specific details about the vehicle or its condition can be discerned from this angle."
+  },
+  {
+    "video_id": "00313a01-97de1f42",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-97de1f42.mov",
+    "frame_index": 605,
+    "timestamp_sec": 20.131695568400772,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. On the left side, there is a red car parked along the curb, and further down the street, another vehicle is partially visible. On the right side, several cars are parked along the sidewalk, and a white sedan is moving forward in the opposite direction. The road ahead has a green light for vehicles, indicating it is safe to proceed. There are no immediate hazards visible in the immediate vicinity."
+  },
+  {
+    "video_id": "00313a01-97de1f42",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-97de1f42.mov",
+    "frame_index": 807,
+    "timestamp_sec": 26.85335260115607,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. The road is illuminated by streetlights, and there are no visible pedestrians or cyclists in the immediate vicinity. The vehicles ahead are stationary at a red traffic light, indicating that the driver must wait for the signal to change before proceeding. There are no other significant hazards or obstacles on the road."
+  },
+  {
+    "video_id": "00313a01-97de1f42",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-97de1f42.mov",
+    "frame_index": 1009,
+    "timestamp_sec": 33.57500963391137,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. On the left side, there is a row of parked cars along the curb, and on the right side, there are more parked cars and a few moving vehicles ahead. The road is illuminated by streetlights, creating a well-lit environment despite the darkness outside. There are no immediate hazards or significant traffic issues visible in the image."
+  },
+  {
+    "video_id": "00313a01-b53a2998",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-b53a2998.mov",
+    "frame_index": 200,
+    "timestamp_sec": 6.653941908713693,
+    "student_description": "The image shows a nighttime street scene with several parked cars on both sides of the road. The street is illuminated by streetlights, creating a dimly lit environment. There are no visible moving vehicles in the immediate foreground, but there are a few cars parked along the right side of the street. The road appears to be clear of any obstructions or hazards. The overall traffic situation seems calm and quiet at this time of night."
+  },
+  {
+    "video_id": "00313a01-b53a2998",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-b53a2998.mov",
+    "frame_index": 401,
+    "timestamp_sec": 13.341153526970954,
+    "student_description": "The image shows a nighttime urban street scene with multiple parked cars on both sides of the road. The street is illuminated by streetlights, creating a dimly lit environment. There are no visible moving vehicles in the immediate foreground, but there are several parked cars along the sides of the street. The road appears to be clear of any obstructions or hazards. The overall atmosphere suggests a quiet, residential area at night."
+  },
+  {
+    "video_id": "00313a01-b53a2998",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-b53a2998.mov",
+    "frame_index": 602,
+    "timestamp_sec": 20.028365145228214,
+    "student_description": "The image shows a nighttime street scene with minimal visibility due to darkness. There is a manhole cover on the left side of the road, and a streetlight is visible in the background. The road appears to be empty except for the vehicle from which the photo is taken. No other vehicles or pedestrians are visible in the immediate vicinity. The overall traffic situation seems calm with no immediate hazards apparent."
+  },
+  {
+    "video_id": "00313a01-b53a2998",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-b53a2998.mov",
+    "frame_index": 803,
+    "timestamp_sec": 26.715576763485476,
+    "student_description": "The image shows a nighttime urban street scene with a clear view of the road ahead. The road is marked with white lines, and there is a parked car in the foreground. The streetlights are on, illuminating the area slightly. There are no other vehicles or pedestrians visible in the immediate vicinity. The overall traffic situation appears calm and quiet."
+  },
+  {
+    "video_id": "00313a01-b53a2998",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00313a01-b53a2998.mov",
+    "frame_index": 1004,
+    "timestamp_sec": 33.40278838174274,
+    "student_description": "The image shows a nighttime urban street scene with multiple lanes of traffic. The road is illuminated by streetlights, and there are no visible pedestrians or cyclists in the immediate vicinity. The vehicles ahead appear to be moving at a moderate speed, and there are no immediate hazards detected on the road. The overall traffic seems to be flowing smoothly without any significant congestion."
+  },
+  {
+    "video_id": "00322f82-286ab9b3",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00322f82-286ab9b3.mov",
+    "frame_index": 200,
+    "timestamp_sec": 6.6633416458852865,
+    "student_description": "The image shows a nighttime urban street scene with multiple lanes of traffic. A white truck is parked on the left side of the road, and there are no other vehicles immediately in front. The streetlights and building lights create a well-lit environment, but the visibility is slightly reduced due to the darkness. There are no pedestrians or cyclists visible in the immediate area. The overall traffic situation appears calm with no immediate hazards."
+  },
+  {
+    "video_id": "00322f82-286ab9b3",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00322f82-286ab9b3.mov",
+    "frame_index": 401,
+    "timestamp_sec": 13.36,
+    "student_description": "The image shows a city street at night with multiple lanes of traffic. The road is illuminated by streetlights and the glow from nearby buildings. There are no visible vehicles on the road, suggesting it might be a quiet time or an empty street. The traffic lights are green, indicating that vehicles can proceed. The overall scene appears calm and well-lit, typical of urban environments during nighttime hours."
+  },
+  {
+    "video_id": "00322f82-286ab9b3",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00322f82-286ab9b3.mov",
+    "frame_index": 601,
+    "timestamp_sec": 20.023341645885285,
+    "student_description": "The image shows a city street at night with multiple lanes of traffic. There is a large arrow painted on the road, indicating a right turn lane. Several vehicles are present, including a white truck in the distance and a red car further down the road. The streetlights are on, illuminating the area. There are no pedestrians visible in the image. The overall traffic appears to be moving smoothly without any immediate hazards."
+  },
+  {
+    "video_id": "00322f82-286ab9b3",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00322f82-286ab9b3.mov",
+    "frame_index": 802,
+    "timestamp_sec": 26.72,
+    "student_description": "The image shows a city street at night with multiple lanes of traffic. There is a red light ahead, indicating that vehicles must stop. The street appears to be relatively empty, with no visible pedestrians or other vehicles in the immediate vicinity. The scene suggests a typical urban environment with clear visibility for drivers."
+  },
+  {
+    "video_id": "00322f82-286ab9b3",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00322f82-286ab9b3.mov",
+    "frame_index": 1002,
+    "timestamp_sec": 33.38334164588529,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. The road is illuminated by streetlights, and there are several vehicles visible, including cars and trucks. Traffic lights are present at various intersections, indicating a well-regulated intersection. The overall scene suggests a typical city street with active traffic flow."
+  },
+  {
+    "video_id": "0032419c-7d20b300",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0032419c-7d20b300.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.688065451532726,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. The road is illuminated by streetlights, and there are several vehicles visible ahead, including a white car in the left lane and a red car further down the road. The road appears to be wet, possibly from recent rain, and there are no immediate hazards visible in the immediate vicinity. The overall traffic seems to be moving at a moderate speed."
+  },
+  {
+    "video_id": "0032419c-7d20b300",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0032419c-7d20b300.mov",
+    "frame_index": 402,
+    "timestamp_sec": 13.376130903065452,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. A blue pickup truck is stopped in the left lane, while several cars are moving ahead. The road appears to be wet, possibly from recent rain, as there are reflections on the pavement. There are no immediate hazards visible in the image."
+  },
+  {
+    "video_id": "0032419c-7d20b300",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0032419c-7d20b300.mov",
+    "frame_index": 603,
+    "timestamp_sec": 20.064196354598177,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. The road is wet, likely from recent rain, and there are several vehicles visible ahead. The lead vehicle is a white sedan, followed closely by a blue sedan. Further back, there is a yellow truck and another white vehicle. The road appears to be in good condition, with clear lane markings. The overall traffic seems moderate, with no immediate hazards visible."
+  },
+  {
+    "video_id": "0032419c-7d20b300",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0032419c-7d20b300.mov",
+    "frame_index": 804,
+    "timestamp_sec": 26.752261806130903,
+    "student_description": "The image shows a nighttime urban street scene with multiple lanes of traffic. The road is illuminated by streetlights and vehicle headlights, creating a well-lit environment despite the darkness. There are several cars visible ahead, including a white sedan in the center lane and a black car to its left. The road appears to be clear, with no immediate hazards visible. The overall traffic seems moderate, with vehicles maintaining a safe distance from each other."
+  },
+  {
+    "video_id": "0032419c-7d20b300",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0032419c-7d20b300.mov",
+    "frame_index": 1005,
+    "timestamp_sec": 33.440327257663625,
+    "student_description": "The image shows a nighttime road scene with multiple vehicles. The main focus is on a white truck in the center lane, which appears to be stopped or moving slowly. To the left, there is a dark-colored vehicle partially visible, and further back, another vehicle is seen with its lights on. On the right side of the road, there is a yellow sign indicating a construction zone ahead. The road is well-lit by streetlights, and there are no other significant traffic objects visible in the immediate vicinity. The overall traffic situation suggests a typical night-time road with some construction activity ahead."
+  },
+  {
+    "video_id": "0033b19f-65613f7e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0033b19f-65613f7e.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.671713576158941,
+    "student_description": "The image shows a multi-lane road with several vehicles, including cars and trucks, moving in both directions. The traffic appears to be moderate, with no immediate signs of congestion. The road is lined with trees and streetlights, and there are no visible hazards or obstructions. The weather seems clear, with no immediate indications of adverse conditions affecting visibility. The overall traffic flow appears to be smooth, with vehicles maintaining a safe distance from each other."
+  },
+  {
+    "video_id": "0033b19f-65613f7e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0033b19f-65613f7e.mov",
+    "frame_index": 402,
+    "timestamp_sec": 13.343427152317881,
+    "student_description": "The image shows a multi-lane road with several cars in various lanes, including a black sedan in the rightmost lane and a white sedan in the leftmost lane. There is a red stop sign ahead, indicating that vehicles must come to a complete stop before proceeding. The road appears to be relatively clear, with no immediate hazards visible. The weather seems overcast, and there are no pedestrians or cyclists visible in the image."
+  },
+  {
+    "video_id": "0033b19f-65613f7e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0033b19f-65613f7e.mov",
+    "frame_index": 604,
+    "timestamp_sec": 20.048333333333332,
+    "student_description": "The image shows a busy urban intersection with multiple lanes of traffic. Several cars are stopped at a red light, while others are moving in different directions. There is a truck on the left side of the frame, and various signs and streetlights are visible along the road. The overall scene suggests typical city traffic conditions with vehicles waiting for the light to change."
+  },
+  {
+    "video_id": "0033b19f-65613f7e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0033b19f-65613f7e.mov",
+    "frame_index": 805,
+    "timestamp_sec": 26.720046909492275,
+    "student_description": "The image shows a street intersection with multiple lanes of traffic. There are several vehicles, including cars and trucks, stopped at a red traffic light. The sky is overcast, and there are no pedestrians visible in the immediate vicinity. The road appears to be relatively clear, with no significant hazards apparent from this angle."
+  },
+  {
+    "video_id": "0033b19f-65613f7e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0033b19f-65613f7e.mov",
+    "frame_index": 1006,
+    "timestamp_sec": 33.39176048565121,
+    "student_description": "The image shows a street intersection with multiple lanes of traffic. There is a red light hanging above the intersection, indicating that vehicles must stop. Several cars are stopped at the intersection, including a black sedan in the foreground and a white van further down the road. The road appears to be relatively clear, with no immediate hazards visible. The sky is overcast, suggesting it might be a cloudy day. There are no pedestrians or other significant traffic objects visible in the image."
+  },
+  {
+    "video_id": "0033b19f-7f07efac",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0033b19f-7f07efac.mov",
+    "frame_index": 202,
+    "timestamp_sec": 6.706178326474623,
+    "student_description": "The image shows a multi-lane highway with several cars in both directions. The road is clear of significant hazards, but there is a white van on the left lane that appears to be slowing down or stopping. The sky is partly cloudy, suggesting it might be early morning or late afternoon. There are no immediate signs of congestion or accidents."
+  },
+  {
+    "video_id": "0033b19f-7f07efac",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0033b19f-7f07efac.mov",
+    "frame_index": 405,
+    "timestamp_sec": 13.445555555555554,
+    "student_description": "The image shows a multi-lane road with a clear view of the road ahead. There is a white car in the left lane, followed by a yellow school bus and several other vehicles further down the road. The road appears to be relatively clear, with no immediate hazards visible. The sky is partly cloudy, suggesting it might be a mild day. There are no visible traffic lights or signs that would indicate specific traffic rules at this moment."
+  },
+  {
+    "video_id": "0033b19f-7f07efac",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0033b19f-7f07efac.mov",
+    "frame_index": 607,
+    "timestamp_sec": 20.15173388203018,
+    "student_description": "The image shows a multi-lane road with a clear view of the road ahead. There is one car in the left lane and another in the right lane, both stopped at a red traffic light. The sky is partly cloudy, and there are trees lining the sides of the road. The road appears to be well-maintained, and there are no immediate hazards visible."
+  },
+  {
+    "video_id": "0033b19f-7f07efac",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0033b19f-7f07efac.mov",
+    "frame_index": 810,
+    "timestamp_sec": 26.89111111111111,
+    "student_description": "The image shows a street intersection with multiple lanes of traffic. There is a red light at the intersection, indicating that vehicles must stop. The road ahead appears to be clear, with no immediate hazards visible. The sky is partly cloudy, suggesting it might be a mild day. There are no other vehicles in the immediate vicinity, but the road extends further into the distance, where more traffic may be present. The overall traffic situation seems calm, with no immediate need for caution."
+  },
+  {
+    "video_id": "0033b19f-7f07efac",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0033b19f-7f07efac.mov",
+    "frame_index": 1012,
+    "timestamp_sec": 33.59728943758573,
+    "student_description": "The image shows a street intersection with multiple lanes of traffic. A black SUV is stopped at a red light in the right lane, while another vehicle is stopped further down the road. There are no other vehicles immediately ahead. The sky is clear with some clouds, suggesting good visibility conditions."
+  },
+  {
+    "video_id": "0034a363-24f318c4",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0034a363-24f318c4.mov",
+    "frame_index": 202,
+    "timestamp_sec": 6.7000549148819335,
+    "student_description": "The image shows a nighttime urban street scene with multiple vehicles. A black sedan is stopped in the middle of the road, while other cars are either parked or moving along the street. The street is illuminated by streetlights and building lights, creating a well-lit environment despite the darkness outside. There are no immediate hazards visible in the image."
+  },
+  {
+    "video_id": "0034a363-24f318c4",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0034a363-24f318c4.mov",
+    "frame_index": 404,
+    "timestamp_sec": 13.400109829763867,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. Several cars are stopped at a red light, including a black sedan in the foreground and a white SUV directly ahead. A yellow taxi is also visible further down the street. The street is lined with tall buildings, and there are no pedestrians or cyclists in sight. The traffic appears to be moving slowly due to the red light."
+  },
+  {
+    "video_id": "0034a363-24f318c4",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0034a363-24f318c4.mov",
+    "frame_index": 607,
+    "timestamp_sec": 20.133333333333333,
+    "student_description": "The image shows a nighttime city street with multiple lanes of traffic. Several cars are stopped at a red light, including a black sedan in the foreground and a white sedan further down the street. The street is lined with tall buildings, and there are no pedestrians visible. The traffic appears to be moving slowly due to the red light."
+  },
+  {
+    "video_id": "0034a363-24f318c4",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0034a363-24f318c4.mov",
+    "frame_index": 809,
+    "timestamp_sec": 26.833388248215268,
+    "student_description": "The image shows a nighttime city street with multiple lanes of traffic. Several cars are stopped at a red light, including a black sedan in the foreground and a white sedan further down the road. Pedestrians are visible on the sidewalks, and there is a bus parked on the left side of the street. The streetlights and building lights create a well-lit urban environment."
+  },
+  {
+    "video_id": "0034a363-24f318c4",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0034a363-24f318c4.mov",
+    "frame_index": 1011,
+    "timestamp_sec": 33.5334431630972,
+    "student_description": "The image shows a nighttime city street with multiple lanes of traffic. Several cars are stopped at a red traffic light, including a silver sedan in the foreground and a white sedan further down the road. Pedestrians are crossing the street at various points, and there is a bus on the left side of the frame. The streetlights and building lights create a well-lit urban environment."
+  },
+  {
+    "video_id": "0035afff-3295dbd6",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-3295dbd6.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.666251032204789,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. A white car is stopped at a red light in the center lane, while other vehicles, including a yellow taxi and a bus, are either stopped or moving slowly behind it. The street is lined with buildings and illuminated by streetlights, creating a typical cityscape atmosphere. There are no immediate hazards visible in the image."
+  },
+  {
+    "video_id": "0035afff-3295dbd6",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-3295dbd6.mov",
+    "frame_index": 403,
+    "timestamp_sec": 13.365667492430498,
+    "student_description": "The image shows a nighttime urban street with multiple vehicles. A yellow bus is stopped at a red light on the left side of the frame, while a white car is stopped in front of it. Further down the street, another white car is stopped behind a green light. The street is lined with buildings and illuminated by streetlights, creating a typical cityscape atmosphere. There are no immediate hazards or dangerous situations visible in the image."
+  },
+  {
+    "video_id": "0035afff-3295dbd6",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-3295dbd6.mov",
+    "frame_index": 605,
+    "timestamp_sec": 20.065083952656206,
+    "student_description": "The image shows a nighttime urban street scene with multiple vehicles. A yellow bus is stopped at a red light, while several cars are also stopped behind it. The road has clear markings for lanes and a pedestrian crossing ahead. The traffic appears to be moving slowly due to the red light. There are no immediate hazards visible in the image."
+  },
+  {
+    "video_id": "0035afff-3295dbd6",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-3295dbd6.mov",
+    "frame_index": 807,
+    "timestamp_sec": 26.764500412881915,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. The road is marked with \"ONLY\" signs, indicating restricted vehicle access. Several cars are visible ahead, with their headlights on, suggesting they are either stationary or moving slowly. There are no immediate hazards visible in the immediate vicinity. The overall traffic appears to be moving smoothly without any significant congestion."
+  },
+  {
+    "video_id": "0035afff-3295dbd6",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-3295dbd6.mov",
+    "frame_index": 1009,
+    "timestamp_sec": 33.46391687310762,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. The road is marked with \"ONLY\" signs, indicating a restricted lane for buses or a specific type of vehicle. There are several cars ahead, some of which have their headlights on, suggesting they are either waiting at a red light or moving slowly. The streetlights and building lights create a dim but illuminated environment. There are no pedestrians visible in the image. The overall traffic appears to be moving slowly, possibly due to congestion or a red light."
+  },
+  {
+    "video_id": "0035afff-434368a1",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-434368a1.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.688333333333333,
+    "student_description": "The image shows a nighttime urban street scene with multiple lanes of traffic. A yellow taxi is stopped at a red light in the center lane, while other vehicles, including cars and trucks, are either stopped or moving slowly behind it. The street is illuminated by streetlights and vehicle headlights, creating a typical cityscape atmosphere. There are no pedestrians visible in the image."
+  },
+  {
+    "video_id": "0035afff-434368a1",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-434368a1.mov",
+    "frame_index": 402,
+    "timestamp_sec": 13.376666666666665,
+    "student_description": "The image shows a nighttime urban street scene with multiple cars parked on both sides of the road. The road is illuminated by streetlights, creating a well-lit environment despite the darkness outside. There are no visible pedestrians or other vehicles in the immediate foreground. The overall atmosphere suggests a quiet, possibly residential area."
+  },
+  {
+    "video_id": "0035afff-434368a1",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-434368a1.mov",
+    "frame_index": 603,
+    "timestamp_sec": 20.064999999999998,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. On the left side, there is a parked car with its rear end facing the camera, and another vehicle partially visible on the right side. The road ahead has several cars stopped at a red traffic light, with their brake lights illuminated. There are no pedestrians visible in the image. The overall scene suggests a typical city street with moderate traffic congestion during nighttime hours."
+  },
+  {
+    "video_id": "0035afff-434368a1",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-434368a1.mov",
+    "frame_index": 804,
+    "timestamp_sec": 26.75333333333333,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. Several cars are parked along the right side of the road, and a few vehicles are moving in the opposite direction. The street is illuminated by streetlights and vehicle headlights, creating a well-lit scene despite the darkness. There are no immediate hazards or obstructions visible in the image."
+  },
+  {
+    "video_id": "0035afff-434368a1",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-434368a1.mov",
+    "frame_index": 1005,
+    "timestamp_sec": 33.44166666666666,
+    "student_description": "The image shows a nighttime urban street scene with multiple vehicles and pedestrians. The main focus is on a red light at an intersection, indicating that vehicles must stop. There are several cars stopped at the intersection, including a white sedan on the left side of the frame and a dark-colored car in the center. A pedestrian is crossing the street near the center of the image, while another pedestrian is walking towards the right side of the frame. The streetlights and building lights provide illumination, but the overall visibility is low due to the darkness."
+  },
+  {
+    "video_id": "0035afff-47378fa3",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-47378fa3.mov",
+    "frame_index": 200,
+    "timestamp_sec": 6.666112956810632,
+    "student_description": "The image shows a nighttime urban street scene with multiple lanes of traffic. The road is illuminated by streetlights, and there are several cars parked along the right side of the street. A few vehicles are visible ahead, including a car in the distance with its brake lights on, indicating it may be stopped or slowing down. There are no immediate signs of congestion or accidents. The overall traffic appears to be moving smoothly, with no significant disruptions observed."
+  },
+  {
+    "video_id": "0035afff-47378fa3",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-47378fa3.mov",
+    "frame_index": 401,
+    "timestamp_sec": 13.365556478405317,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. Several vehicles are parked along the sides of the road, and a few cars are moving in both directions. The street is illuminated by streetlights and vehicle headlights, creating a well-lit scene despite the darkness. There are no immediate hazards or obstructions visible in the image."
+  },
+  {
+    "video_id": "0035afff-47378fa3",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-47378fa3.mov",
+    "frame_index": 602,
+    "timestamp_sec": 20.065,
+    "student_description": "The image shows a nighttime urban street scene with multiple lanes of traffic. A white van is stopped at a red light in the left lane, while several cars are stopped further down the road. The right side of the street has a pedestrian crosswalk with no visible pedestrians crossing. There are no other significant traffic signs or signals visible in the image."
+  },
+  {
+    "video_id": "0035afff-47378fa3",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-47378fa3.mov",
+    "frame_index": 802,
+    "timestamp_sec": 26.731112956810634,
+    "student_description": "The image shows a nighttime urban street scene with multiple cars stopped at a red traffic light. The road is marked with white dashed lines, indicating a two-way flow. There are no visible pedestrians or cyclists in the immediate vicinity of the intersection. The vehicles are stationary, waiting for the light to change. The overall traffic situation appears calm, with no immediate hazards or congestion."
+  },
+  {
+    "video_id": "0035afff-47378fa3",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-47378fa3.mov",
+    "frame_index": 1003,
+    "timestamp_sec": 33.430556478405315,
+    "student_description": "The image shows a nighttime urban street scene with multiple cars stopped at a red traffic light. The road is illuminated by streetlights, and there are no pedestrians visible. The vehicles are positioned in a single file line, indicating that they are waiting for the light to change. There are no immediate hazards or obstacles on the road, and the traffic appears to be moving smoothly."
+  },
+  {
+    "video_id": "0035afff-572b2d4e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-572b2d4e.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.699722222222222,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. Several cars are stopped or moving slowly, and there are orange traffic cones placed on the right side of the road, indicating construction or maintenance work. The streetlights and vehicle headlights create a illuminated path ahead, suggesting that the area is well-lit despite the darkness. There are no pedestrians visible in the image."
+  },
+  {
+    "video_id": "0035afff-572b2d4e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-572b2d4e.mov",
+    "frame_index": 402,
+    "timestamp_sec": 13.399444444444445,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. Several cars are stopped at a red light, with their brake lights illuminated. There is a yellow construction cone on the left side of the road, indicating a possible work zone or lane closure. The street is lined with buildings and streetlights, creating a typical cityscape atmosphere. The traffic appears to be moving slowly, likely due to the red light."
+  },
+  {
+    "video_id": "0035afff-572b2d4e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-572b2d4e.mov",
+    "frame_index": 603,
+    "timestamp_sec": 20.099166666666665,
+    "student_description": "The image shows a nighttime urban street scene with multiple cars stopped at a red traffic light. The foreground features a dark-colored sedan with its brake lights illuminated, indicating it is stationary. Behind this car, there are other vehicles, including a white van and a black sedan, all stopped at the intersection. The street is lined with buildings, and the scene is illuminated by streetlights and the headlights of the stationary vehicles. There are no pedestrians visible in the image."
+  },
+  {
+    "video_id": "0035afff-572b2d4e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-572b2d4e.mov",
+    "frame_index": 804,
+    "timestamp_sec": 26.79888888888889,
+    "student_description": "The image shows a nighttime urban street scene with multiple vehicles. A black SUV is stopped at a red traffic light, its brake lights illuminated. To the left, there is a yellow taxi and another vehicle partially visible. Further down the street, a white van is parked on the right side of the road. The streetlights and building lights create a dimly lit environment, indicating it is late evening or night. There are no pedestrians visible in the image."
+  },
+  {
+    "video_id": "0035afff-572b2d4e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-572b2d4e.mov",
+    "frame_index": 1005,
+    "timestamp_sec": 33.49861111111111,
+    "student_description": "The image shows a nighttime urban street scene with multiple vehicles. A black SUV is stopped at a red traffic light, its brake lights illuminated. To the left, a yellow taxi is partially visible, and further down the street, another vehicle is seen with its headlights on. The street is wet, indicating recent rain, and there are no pedestrians in sight. The overall traffic appears to be moving slowly due to the red light."
+  },
+  {
+    "video_id": "0035afff-bd191d6a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-bd191d6a.mov",
+    "frame_index": 200,
+    "timestamp_sec": 6.660857538035962,
+    "student_description": "The image shows a nighttime street scene with several cars parked along the side of the road. A black SUV is parked near the curb, and there are other vehicles visible in the background. The streetlights are on, illuminating parts of the scene. There are no immediate signs of movement or activity, suggesting a quiet moment in the neighborhood."
+  },
+  {
+    "video_id": "0035afff-bd191d6a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-bd191d6a.mov",
+    "frame_index": 401,
+    "timestamp_sec": 13.355019363762102,
+    "student_description": "The image shows a nighttime urban street scene with multiple cars parked along both sides of the road. The street is illuminated by streetlights, creating a dimly lit environment. There are no visible pedestrians or other vehicles in the immediate vicinity. The road appears to be clear of any obstructions, and the vehicles are stationary. The overall atmosphere suggests a quiet, possibly residential area at night."
+  },
+  {
+    "video_id": "0035afff-bd191d6a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-bd191d6a.mov",
+    "frame_index": 602,
+    "timestamp_sec": 20.049181189488245,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. There is a \"STOP\" sign on the right side of the road, indicating a potential stop point for vehicles. The street appears to be partially blocked or under construction, as there are orange barriers along the left side of the road. Several cars are visible ahead, with their headlights illuminating the road ahead. The overall scene suggests a typical city street at night with moderate traffic flow."
+  },
+  {
+    "video_id": "0035afff-bd191d6a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-bd191d6a.mov",
+    "frame_index": 803,
+    "timestamp_sec": 26.743343015214386,
+    "student_description": "The image shows a nighttime urban street scene with multiple cars parked along both sides of the road. The street is illuminated by streetlights, creating a dimly lit environment. There are no visible pedestrians or other vehicles in the immediate vicinity. The road appears to be clear of any obstructions, and the vehicles are stationary. The overall atmosphere suggests a quiet, possibly residential area at night."
+  },
+  {
+    "video_id": "0035afff-bd191d6a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/0035afff-bd191d6a.mov",
+    "frame_index": 1004,
+    "timestamp_sec": 33.43750484094053,
+    "student_description": "The image shows a nighttime urban street scene with multiple cars parked on both sides of the road. The street is illuminated by streetlights, and there is a full moon visible in the sky. The road appears to be relatively clear, with no immediate signs of congestion or accidents. The vehicles are stationary, suggesting that they might be waiting for a signal or at a stop. There are no pedestrians visible in the image."
+  },
+  {
+    "video_id": "00378858-c5f802ac",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00378858-c5f802ac.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.682792046396023,
+    "student_description": "The image shows a nighttime city street with multiple lanes of traffic. Several vehicles, including a yellow taxi on the right side of the frame, are visible. The street is illuminated by streetlights and building lights, creating a well-lit environment despite the darkness outside. There are no immediate signs of congestion or accidents in the visible portion of the street."
+  },
+  {
+    "video_id": "00378858-c5f802ac",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00378858-c5f802ac.mov",
+    "frame_index": 402,
+    "timestamp_sec": 13.365584092792046,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. On the left side, there is a yellow taxi and a white car stopped at a red light. The right side features a bus and another yellow taxi. The street is illuminated by streetlights and the headlights of various vehicles, creating a well-lit scene despite the darkness. There are no immediate hazards visible in the image."
+  },
+  {
+    "video_id": "00378858-c5f802ac",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00378858-c5f802ac.mov",
+    "frame_index": 603,
+    "timestamp_sec": 20.04837613918807,
+    "student_description": "The image shows a nighttime urban street scene with multiple vehicles and pedestrians. A yellow taxi is stopped at a red light, while other cars are either stationary or moving slowly. Pedestrians are visible on the sidewalk, and there are no immediate hazards in the immediate vicinity of the camera's position. The overall traffic appears to be moving cautiously, likely due to the low visibility conditions."
+  },
+  {
+    "video_id": "00378858-c5f802ac",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00378858-c5f802ac.mov",
+    "frame_index": 804,
+    "timestamp_sec": 26.731168185584092,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. Several vehicles, including a yellow taxi on the right side of the frame, are visible. The street is illuminated by streetlights and the headlights of the cars ahead. There are no immediate hazards or obstructions in the immediate view. The traffic appears to be moving smoothly, with no significant congestion observed."
+  },
+  {
+    "video_id": "00378858-c5f802ac",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00378858-c5f802ac.mov",
+    "frame_index": 1005,
+    "timestamp_sec": 33.41396023198011,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. On the right side, there is a yellow taxi and several other vehicles, including a white van and a black car. The street is illuminated by streetlights and the headlights of the vehicles. There are no immediate hazards visible in the image."
+  },
+  {
+    "video_id": "00390995-49d9a01e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00390995-49d9a01e.mov",
+    "frame_index": 200,
+    "timestamp_sec": 6.6699916874480465,
+    "student_description": "The image shows a street with several parked cars on both sides of the road. The vehicles are lined up along the curb, and there is a sidewalk adjacent to the parked cars. The street appears to be in an urban area, possibly a residential or commercial neighborhood. There are no visible pedestrians or moving vehicles in the immediate foreground. The overall scene suggests a calm, quiet moment on the street without any active traffic or significant activity."
+  },
+  {
+    "video_id": "00390995-49d9a01e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00390995-49d9a01e.mov",
+    "frame_index": 401,
+    "timestamp_sec": 13.373333333333333,
+    "student_description": "The image shows a street with multiple parked cars on both sides of the road. The vehicles are lined up neatly along the curbside, indicating a well-organized parking area. There are no visible moving vehicles in the immediate foreground, suggesting that the street is currently quiet or not heavily trafficked at this moment. The buildings lining the street appear to be residential or mixed-use properties, with balconies and windows visible. The sky is clear, indicating good weather conditions. There are no pedestrians or other significant traffic elements in the scene."
+  },
+  {
+    "video_id": "00390995-49d9a01e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00390995-49d9a01e.mov",
+    "frame_index": 601,
+    "timestamp_sec": 20.043325020781378,
+    "student_description": "The image shows a residential street with multiple parked cars on both sides of the road. The street is relatively clear, with no immediate hazards visible. There are no pedestrians or other vehicles in the immediate vicinity. The traffic appears to be moving smoothly, with no signs of congestion or accidents. The weather looks clear, suggesting good visibility for drivers."
+  },
+  {
+    "video_id": "00390995-49d9a01e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00390995-49d9a01e.mov",
+    "frame_index": 802,
+    "timestamp_sec": 26.746666666666666,
+    "student_description": "The image shows a street with multiple parked cars on both sides, including a black sedan in the foreground. There is a stop sign ahead, indicating a potential intersection or driveway. The road appears to be clear of any immediate hazards, but the presence of parked cars suggests that drivers should exercise caution when moving forward."
+  },
+  {
+    "video_id": "00390995-49d9a01e",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00390995-49d9a01e.mov",
+    "frame_index": 1002,
+    "timestamp_sec": 33.41665835411471,
+    "student_description": "The image shows a residential street with parked cars on both sides of the road. The road is clear, with no visible hazards or obstacles. There are no pedestrians or other vehicles in the immediate vicinity. The sky is clear, suggesting good weather conditions. The street appears to be quiet, with no signs of congestion or heavy traffic."
+  },
+  {
+    "video_id": "00391a82-8be5b76d",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00391a82-8be5b76d.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.694467382328654,
+    "student_description": "The image shows a city street with multiple lanes of traffic. Several cars are stopped at a red light, while others are moving ahead. There is a pedestrian crossing on the right side of the street, and a snowbank is visible next to it. The buildings in the background have large windows, indicating they might be commercial or office spaces. The overall scene suggests an urban environment during the evening or early night hours, as the lights from the vehicles and buildings are illuminated."
+  },
+  {
+    "video_id": "00391a82-8be5b76d",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00391a82-8be5b76d.mov",
+    "frame_index": 403,
+    "timestamp_sec": 13.422240572529589,
+    "student_description": "The image shows a city street with multiple lanes of traffic. Several cars are stopped at a red light, including a silver SUV on the right side of the frame and a black SUV in front of it. There is also a white car behind the silver SUV. The street is lined with tall buildings, and there are no pedestrians visible. The traffic appears to be moving slowly due to the red light."
+  },
+  {
+    "video_id": "00391a82-8be5b76d",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00391a82-8be5b76d.mov",
+    "frame_index": 605,
+    "timestamp_sec": 20.150013762730524,
+    "student_description": "The image shows a city street with multiple lanes of traffic. Several cars are visible, including a red car in the center lane and a white car on the right side. There is a pedestrian crossing ahead, marked by a crosswalk. The street appears to be well-lit, suggesting it might be early morning or late evening. No other significant traffic conditions are immediately apparent from this single frame."
+  },
+  {
+    "video_id": "00391a82-8be5b76d",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00391a82-8be5b76d.mov",
+    "frame_index": 807,
+    "timestamp_sec": 26.877786952931462,
+    "student_description": "The image shows a city street intersection with multiple lanes of traffic. The road is wet, likely from recent rain or snow melting. There are several vehicles on the road, including a car in the foreground and others further down the street. Traffic lights are visible at various intersections, indicating a well-regulated traffic system. Pedestrian crossings are present, but no pedestrians are immediately visible. The overall scene suggests a typical urban environment with moderate traffic flow."
+  },
+  {
+    "video_id": "00391a82-8be5b76d",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00391a82-8be5b76d.mov",
+    "frame_index": 1009,
+    "timestamp_sec": 33.605560143132394,
+    "student_description": "The image shows a city street intersection with multiple lanes of traffic. There is a pedestrian crossing in the foreground, and several vehicles are present on the road. The traffic lights are visible at various points along the intersection, indicating a controlled traffic system. The overall scene suggests an urban environment with typical city infrastructure."
+  },
+  {
+    "video_id": "00391a82-d1428e56",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00391a82-d1428e56.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.67145988420182,
+    "student_description": "The image shows a nighttime road scene with multiple vehicles. The road is wet, possibly from recent rain, and there are snow patches on the right side of the road. Several cars are visible ahead, with their brake lights illuminated, indicating they are slowing down or stopping. A yellow left-turn sign is visible on the right side of the road, suggesting an upcoming turn. The overall traffic appears to be moving slowly, likely due to the weather conditions."
+  },
+  {
+    "video_id": "00391a82-d1428e56",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00391a82-d1428e56.mov",
+    "frame_index": 403,
+    "timestamp_sec": 13.376111111111111,
+    "student_description": "The image shows a nighttime road scene with multiple vehicles on the road ahead. The road is wet, possibly from recent rain or snow, and there are several cars visible in the distance. The road appears to be curving slightly to the right. There are no immediate hazards visible in the image. The visibility is somewhat limited due to the darkness of the night."
+  },
+  {
+    "video_id": "00391a82-d1428e56",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00391a82-d1428e56.mov",
+    "frame_index": 604,
+    "timestamp_sec": 20.04757099531293,
+    "student_description": "The image shows a nighttime street scene with a car's dashboard in the foreground, displaying a speedometer reading of 25 mph. The road ahead is illuminated by streetlights, and there are no other vehicles or pedestrians visible. The surroundings include trees and houses, suggesting a residential area. The visibility is slightly reduced due to the low light conditions."
+  },
+  {
+    "video_id": "00391a82-d1428e56",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00391a82-d1428e56.mov",
+    "frame_index": 806,
+    "timestamp_sec": 26.752222222222223,
+    "student_description": "The image shows a nighttime street scene with a car in the foreground, its headlights illuminating the road ahead. The car appears to be moving forward, as indicated by the blurred motion of the background. There is another vehicle visible further down the road, also illuminated by its headlights. The street is lined with trees and houses, suggesting a residential area. The overall visibility is low due to the darkness, but the headlights provide some illumination."
+  },
+  {
+    "video_id": "00391a82-d1428e56",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00391a82-d1428e56.mov",
+    "frame_index": 1007,
+    "timestamp_sec": 33.42368210642404,
+    "student_description": "The image shows a nighttime street scene with a car's dashboard view. The road is wet, possibly from recent rain or melting snow. There are no other vehicles in sight, but there is a white sedan approaching from the right side of the frame. The streetlights are on, illuminating the area slightly. The surroundings include trees and houses, suggesting a residential neighborhood. The visibility is low due to the darkness, making it difficult to discern specific details about the environment beyond what has been described."
+  },
+  {
+    "video_id": "003baca5-70c87fc6",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-70c87fc6.mov",
+    "frame_index": 200,
+    "timestamp_sec": 6.674425048489886,
+    "student_description": "The image shows a busy urban street with multiple vehicles. A white truck is parked on the left side of the road, while a silver Citroën minivan is stopped in front of it. Further down the road, there is a white car and another vehicle that appears to be a bus or a large van. The road is lined with trees and buildings, and there are no visible pedestrians in the immediate vicinity. The traffic seems to be moving slowly, possibly due to congestion or a red light ahead."
+  },
+  {
+    "video_id": "003baca5-70c87fc6",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-70c87fc6.mov",
+    "frame_index": 401,
+    "timestamp_sec": 13.382222222222222,
+    "student_description": "The image shows a street with multiple lanes of traffic. On the right side, there is a blue car parked near the curb, and further down the road, another blue car is visible. The road appears to be clear, with no immediate hazards in the immediate vicinity. The sky is partly cloudy, suggesting it might be a mild day. There are no pedestrians or other vehicles immediately ahead that would require attention from the driver. The overall traffic situation seems calm, with no immediate need for caution."
+  },
+  {
+    "video_id": "003baca5-70c87fc6",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-70c87fc6.mov",
+    "frame_index": 601,
+    "timestamp_sec": 20.05664727071211,
+    "student_description": "The image shows a street with multiple lanes of traffic. On the left side, there is a white car parked near the curb, and further down the street, another white car is visible. A pedestrian is crossing the street in the middle lane. On the right side, there is a green trash bin and a red triangular sign indicating a yield or stop sign ahead. The street appears to be relatively clear, with no immediate hazards visible."
+  },
+  {
+    "video_id": "003baca5-70c87fc6",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-70c87fc6.mov",
+    "frame_index": 802,
+    "timestamp_sec": 26.764444444444443,
+    "student_description": "The image shows a city street with multiple lanes of traffic. On the right side, there is a white taxi with its roof sign displaying \"TAXI\" in red letters. The taxi is parked near the curb, and there are no other vehicles immediately behind it. The street appears to be relatively clear, with no immediate hazards visible. The weather is overcast, and the sky is cloudy. There are no pedestrians or cyclists visible in the image."
+  },
+  {
+    "video_id": "003baca5-70c87fc6",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-70c87fc6.mov",
+    "frame_index": 1002,
+    "timestamp_sec": 33.43886949293433,
+    "student_description": "The image shows a street with a pedestrian crossing in the foreground. There is a car approaching from the left side of the intersection, and another car is parked on the right side of the street. The sky is clear with some clouds, and there are trees lining the street. No other vehicles or pedestrians are visible in the immediate vicinity. The overall scene appears to be a quiet residential area with no significant traffic congestion."
+  },
+  {
+    "video_id": "003baca5-aab2e274",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-aab2e274.mov",
+    "frame_index": 200,
+    "timestamp_sec": 6.670552317513184,
+    "student_description": "The image shows a street with a white car parked on the right side of the road. The car has a visible license plate and is positioned near a curb. There are no other vehicles or pedestrians in the immediate vicinity. The road appears to be clear, and there are no visible traffic signs or signals. The sky is clear, suggesting good weather conditions."
+  },
+  {
+    "video_id": "003baca5-aab2e274",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-aab2e274.mov",
+    "frame_index": 400,
+    "timestamp_sec": 13.341104635026367,
+    "student_description": "The image shows a two-lane road with a white dashed line in the center. On the right side of the road, there is a parked car with its rear end facing the camera. The road appears to be clear of other vehicles, and there are no immediate signs of congestion or hazards. The surrounding area includes trees and a building on the right side of the road."
+  },
+  {
+    "video_id": "003baca5-aab2e274",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-aab2e274.mov",
+    "frame_index": 600,
+    "timestamp_sec": 20.01165695253955,
+    "student_description": "The image shows a street with a white van parked on the left side of the road, facing away from the camera. There is a pedestrian crossing ahead, marked by white lines on the asphalt. The road appears to be in good condition, with no immediate hazards visible. The sky is clear, suggesting good weather conditions. No other vehicles or pedestrians are visible in the immediate vicinity."
+  },
+  {
+    "video_id": "003baca5-aab2e274",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-aab2e274.mov",
+    "frame_index": 800,
+    "timestamp_sec": 26.682209270052734,
+    "student_description": "The image shows a street with a white minivan in the center lane, approaching a roundabout. The minivan is positioned slightly to the right of the center line, indicating it may be preparing to make a right turn. There are no other vehicles immediately visible in the immediate vicinity of the minivan. The road appears to be well-maintained, with clear markings and no immediate hazards. The surrounding area includes greenery and some buildings, suggesting an urban or suburban setting. The sky is clear, indicating good weather conditions."
+  },
+  {
+    "video_id": "003baca5-aab2e274",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-aab2e274.mov",
+    "frame_index": 1000,
+    "timestamp_sec": 33.352761587565915,
+    "student_description": "The image shows a two-lane road with a white van in the left lane and a person walking on the right side of the road. The van is ahead of the camera vehicle, and there are no other vehicles visible in the immediate vicinity. The road appears to be clear, and the weather is sunny with clear skies. There are no visible hazards or obstacles in the immediate area."
+  },
+  {
+    "video_id": "003baca5-ad660439",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-ad660439.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.692777777777778,
+    "student_description": "The image shows a street with several cars parked along the side. There is a white van in the center of the frame, positioned between two other vehicles. The street appears to be relatively clear, with no immediate signs of congestion or accidents. The weather seems clear, and there are no visible hazards in the immediate vicinity. The overall traffic situation appears calm and orderly."
+  },
+  {
+    "video_id": "003baca5-ad660439",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-ad660439.mov",
+    "frame_index": 402,
+    "timestamp_sec": 13.385555555555555,
+    "student_description": "The image shows a busy urban street with multiple lanes of traffic. A white SUV is stopped at a red light, while a yellow truck is parked on the right side of the road. There are other vehicles in the background, including a bus and a car. The road appears to be well-maintained, and there are no immediate hazards visible in the image."
+  },
+  {
+    "video_id": "003baca5-ad660439",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-ad660439.mov",
+    "frame_index": 603,
+    "timestamp_sec": 20.078333333333333,
+    "student_description": "The image shows a street intersection with multiple lanes of traffic. A white Lincoln Navigator is stopped at a red light, positioned in the center of the intersection. The vehicle's brake lights are illuminated, indicating it has come to a complete stop. There are no other vehicles immediately visible in the immediate vicinity of the intersection. The traffic light above the vehicle is red, suggesting that drivers must wait for it to change before proceeding. The surrounding area appears to be a typical urban or suburban setting with clear weather conditions."
+  },
+  {
+    "video_id": "003baca5-ad660439",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-ad660439.mov",
+    "frame_index": 804,
+    "timestamp_sec": 26.77111111111111,
+    "student_description": "The image shows a white Lincoln Navigator parked on the side of a street with its rear lights illuminated. The vehicle is positioned near a pedestrian crossing, and there are no other vehicles or pedestrians visible in the immediate vicinity. The street appears to be relatively quiet at this moment."
+  },
+  {
+    "video_id": "003baca5-ad660439",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-ad660439.mov",
+    "frame_index": 1005,
+    "timestamp_sec": 33.46388888888889,
+    "student_description": "The image shows a white Lincoln SUV parked on the side of a street with its rear facing the camera. The vehicle is positioned near a curb, and there is another white van parked further down the street in the background. The sky is clear and blue, indicating good weather conditions. There are no other vehicles or pedestrians visible in the immediate vicinity of the parked SUV. The scene appears to be a quiet residential or commercial area with no significant traffic congestion."
+  },
+  {
+    "video_id": "003baca5-d6cd84e5",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-d6cd84e5.mov",
+    "frame_index": 200,
+    "timestamp_sec": 6.676348547717843,
+    "student_description": "The image shows a street scene with a car in the foreground, positioned on the right side of the road. The car appears to be stationary or moving very slowly. There is another vehicle ahead, which is partially visible on the left side of the image. The background includes buildings and a fence, indicating an urban setting. The sky is clear, suggesting good weather conditions. No immediate hazards are visible in the image."
+  },
+  {
+    "video_id": "003baca5-d6cd84e5",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-d6cd84e5.mov",
+    "frame_index": 401,
+    "timestamp_sec": 13.386078838174274,
+    "student_description": "The image shows a street with a clear view of the road ahead. There is a single car in front, positioned slightly to the right of the center of the frame. The road appears to be wide enough for two-way traffic, but there are no other vehicles visible in the immediate vicinity. The surroundings include some buildings and trees lining the street, and there are no visible pedestrians or cyclists in the scene. The overall traffic situation seems calm, with no immediate hazards apparent from this perspective."
+  },
+  {
+    "video_id": "003baca5-d6cd84e5",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-d6cd84e5.mov",
+    "frame_index": 602,
+    "timestamp_sec": 20.095809128630705,
+    "student_description": "The image shows a street scene with a car in the foreground, positioned on the right side of the road. The car appears to be stationary or moving very slowly. There is another vehicle ahead, which is also stationary. A pedestrian is walking along the sidewalk on the right side of the street. The street is lined with trees and buildings, and there are no other vehicles visible in the immediate vicinity. The overall traffic situation seems calm, with no signs of congestion or urgency."
+  },
+  {
+    "video_id": "003baca5-d6cd84e5",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-d6cd84e5.mov",
+    "frame_index": 803,
+    "timestamp_sec": 26.805539419087136,
+    "student_description": "The image shows a street with multiple cars, including a black sedan in the foreground and a white sedan further down the road. There is a pedestrian crossing sign on the left side of the road. The sky is clear, indicating good weather conditions."
+  },
+  {
+    "video_id": "003baca5-d6cd84e5",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003baca5-d6cd84e5.mov",
+    "frame_index": 1004,
+    "timestamp_sec": 33.51526970954357,
+    "student_description": "The image shows a street with a Chevrolet Cruze car stopped at a red light. The car is positioned in the center of the frame, with its brake lights illuminated. There is another vehicle partially visible in the foreground, likely ahead of the Chevrolet Cruze. The street appears to be relatively clear, with no other vehicles immediately visible in the immediate vicinity. The background includes some greenery and buildings, suggesting an urban or suburban setting. The traffic light is not clearly visible, but the red light indicates that vehicles behind the Chevrolet Cruze should stop."
+  },
+  {
+    "video_id": "003c4a61-52588960",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003c4a61-52588960.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.677316267547481,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. Several cars are stopped or moving slowly, with their headlights illuminating the road ahead. The road is marked with yellow lines, indicating a no-parking zone. There are no immediate hazards visible in the image."
+  },
+  {
+    "video_id": "003c4a61-52588960",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003c4a61-52588960.mov",
+    "frame_index": 403,
+    "timestamp_sec": 13.387853014037985,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. Several cars are visible ahead, including a white SUV on the right side of the frame and a black sedan in the center lane. The road is illuminated by streetlights, and there are no immediate hazards visible. The traffic appears to be moving at a moderate speed, and there are no pedestrians or cyclists in sight. The overall scene suggests a typical evening commute with moderate traffic flow."
+  },
+  {
+    "video_id": "003c4a61-52588960",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003c4a61-52588960.mov",
+    "frame_index": 605,
+    "timestamp_sec": 20.09838976052849,
+    "student_description": "The image shows a nighttime urban street scene with multiple lanes of traffic. A white bus is stopped at a red traffic light on the right side of the frame, while several cars are stopped ahead in both directions. The road has clear markings for crosswalks, and there are no immediate hazards visible in the immediate vicinity. The overall traffic appears to be moving slowly due to the red light."
+  },
+  {
+    "video_id": "003c4a61-52588960",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003c4a61-52588960.mov",
+    "frame_index": 807,
+    "timestamp_sec": 26.80892650701899,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. A white sedan is stopped at a red traffic light in the center lane, while another vehicle is stopped further down the road. The street is illuminated by streetlights and the headlights of the vehicles. There are no pedestrians visible in the image. The traffic appears to be moving slowly due to the red light."
+  },
+  {
+    "video_id": "003c4a61-52588960",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003c4a61-52588960.mov",
+    "frame_index": 1009,
+    "timestamp_sec": 33.5194632535095,
+    "student_description": "The image shows a nighttime urban street scene from inside a vehicle. The road is illuminated by streetlights, and there are no visible pedestrians or other vehicles in the immediate vicinity. The traffic light ahead is red, indicating that vehicles must stop. There are no other cars or people visible in the frame."
+  },
+  {
+    "video_id": "003e23ee-07d32feb",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003e23ee-07d32feb.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.66647229114971,
+    "student_description": "The image shows a busy urban street with multiple vehicles stopped at a red light. The foreground features a white BMW X5 with its brake lights on, indicating it is stationary. Behind it, there is a silver SUV also stopped at the light. To the right, a white bus is partially visible, suggesting it is part of a larger transit system. The street appears wet, possibly from recent rain, and there are no pedestrians in sight. The overall scene indicates typical city traffic conditions during a red light."
+  },
+  {
+    "video_id": "003e23ee-07d32feb",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003e23ee-07d32feb.mov",
+    "frame_index": 403,
+    "timestamp_sec": 13.366111111111111,
+    "student_description": "The image shows a busy urban street with multiple lanes of traffic. A white BMW X6 is stopped at a red light, while other vehicles, including a white van and a bus, are also stopped behind it. The street appears wet, suggesting recent rain. There are no immediate hazards visible in the image."
+  },
+  {
+    "video_id": "003e23ee-07d32feb",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003e23ee-07d32feb.mov",
+    "frame_index": 604,
+    "timestamp_sec": 20.032583402260823,
+    "student_description": "The image shows a busy urban intersection with multiple lanes of traffic. Several cars are stopped at a red light, including a white SUV in the left lane and a silver sedan in the right lane. There is a yellow construction barrier on the left side of the street. The road appears wet, suggesting recent rain. Traffic lights are visible at various points around the intersection."
+  },
+  {
+    "video_id": "003e23ee-07d32feb",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003e23ee-07d32feb.mov",
+    "frame_index": 806,
+    "timestamp_sec": 26.732222222222223,
+    "student_description": "The image shows a busy urban street with multiple lanes of traffic. Several cars are stopped at a red light, including a white BMW X5 in the left lane and a silver SUV in the center lane. A white sedan is stopped behind them in the right lane. The road appears wet, suggesting recent rain. There are no pedestrians visible in the image. The traffic lights are clearly visible above each lane, indicating that the vehicles are waiting for the light to change."
+  },
+  {
+    "video_id": "003e23ee-07d32feb",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003e23ee-07d32feb.mov",
+    "frame_index": 1007,
+    "timestamp_sec": 33.39869451337193,
+    "student_description": "The image shows a busy urban street with multiple lanes of traffic. Several cars are stopped at a red light, including a white BMW in the left lane and a black SUV in the right lane. The road is wet, indicating recent rain, and there are no visible pedestrians or cyclists. The buildings lining the street have large windows, suggesting they might be commercial or office spaces. The overall scene depicts typical city traffic conditions during inclement weather."
+  },
+  {
+    "video_id": "003e23ee-67d25f19",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003e23ee-67d25f19.mov",
+    "frame_index": 200,
+    "timestamp_sec": 6.6808215376075495,
+    "student_description": "The image shows a street with two cars parked on the side of the road. The car in the foreground is a black Toyota minivan, and the car behind it is a black sedan. Both vehicles have their brake lights on, indicating they are stationary. There is no visible movement or interaction between the vehicles. The background includes trees and a building, suggesting an urban or suburban setting. No other vehicles or pedestrians are visible in the immediate vicinity."
+  },
+  {
+    "video_id": "003e23ee-67d25f19",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003e23ee-67d25f19.mov",
+    "frame_index": 400,
+    "timestamp_sec": 13.361643075215099,
+    "student_description": "The image shows a busy urban street with multiple lanes of traffic. Several cars are stopped at a red light, including a black SUV in the foreground and another vehicle further down the road. The road is lined with trees and buildings, and there are no immediate signs of congestion or accidents. The weather appears overcast, suggesting it might be a cool day. There are no pedestrians visible in the image."
+  },
+  {
+    "video_id": "003e23ee-67d25f19",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003e23ee-67d25f19.mov",
+    "frame_index": 600,
+    "timestamp_sec": 20.04246461282265,
+    "student_description": "The image shows a busy urban street with multiple lanes of traffic. Several cars are stopped at a red light, including a white sedan on the right side of the frame and a black SUV in the middle lane. The road is lined with trees and buildings, indicating an urban setting. There are no pedestrians visible in the image. The traffic appears to be moving slowly due to the red light."
+  },
+  {
+    "video_id": "003e23ee-67d25f19",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003e23ee-67d25f19.mov",
+    "frame_index": 800,
+    "timestamp_sec": 26.723286150430198,
+    "student_description": "The image shows a busy urban street with multiple lanes of traffic. Several cars are stopped at a red light, including a white sedan on the right side of the frame and a black SUV in front of it. There is also a black Toyota vehicle ahead of the white sedan. The road appears to be wide, with clear lane markings. The sky is overcast, suggesting it might be a cloudy day. No pedestrians or cyclists are visible in the image."
+  },
+  {
+    "video_id": "003e23ee-67d25f19",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/003e23ee-67d25f19.mov",
+    "frame_index": 1000,
+    "timestamp_sec": 33.40410768803775,
+    "student_description": "The image shows a busy urban street with multiple lanes of traffic. Several cars are stopped at a red light, including a black Toyota minivan in the foreground and a white sedan further back. There is also a white van on the right side of the frame. The road appears to be wide, with clear lane markings. The sky is overcast, suggesting it might be early morning or late afternoon. No pedestrians are visible in the immediate vicinity."
+  },
+  {
+    "video_id": "004071a4-049b7b85",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-049b7b85.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.665641025641026,
+    "student_description": "The image shows a city street with a clear blue sky above. There is a large brick building on the left side of the street, and a fence running along the sidewalk in front of it. The street appears to be relatively empty, with no visible vehicles or pedestrians. The road is wide and well-maintained, with no immediate hazards apparent from this angle. The overall scene suggests a quiet, possibly early morning or late afternoon setting in an urban area."
+  },
+  {
+    "video_id": "004071a4-049b7b85",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-049b7b85.mov",
+    "frame_index": 403,
+    "timestamp_sec": 13.364444444444445,
+    "student_description": "The image shows a street with multiple lanes of traffic, including cars parked on both sides of the road. There is a pedestrian crossing sign visible near the center of the image. The sky is clear, indicating good weather conditions. No immediate hazards or accidents are apparent in the scene."
+  },
+  {
+    "video_id": "004071a4-049b7b85",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-049b7b85.mov",
+    "frame_index": 604,
+    "timestamp_sec": 20.03008547008547,
+    "student_description": "The image shows a busy urban street with multiple lanes of traffic. Several cars are parked along the sides of the road, and a few vehicles are moving in both directions. The road appears to be relatively clear, with no immediate hazards visible. The sky is clear, suggesting good weather conditions. There are no pedestrians or cyclists visible in the image. The overall traffic seems to be flowing smoothly without any significant congestion."
+  },
+  {
+    "video_id": "004071a4-049b7b85",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-049b7b85.mov",
+    "frame_index": 806,
+    "timestamp_sec": 26.72888888888889,
+    "student_description": "The image shows a street with multiple lanes of traffic. On the left side, there is a row of parked cars, including a black SUV and a silver sedan. The road ahead has several vehicles, including a white car and a blue car. There is also a person walking on the sidewalk to the right. The sky is clear, indicating good weather conditions."
+  },
+  {
+    "video_id": "004071a4-049b7b85",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-049b7b85.mov",
+    "frame_index": 1007,
+    "timestamp_sec": 33.39452991452991,
+    "student_description": "The image shows a street scene with a person walking on the sidewalk near a crosswalk sign. There is a car parked on the side of the road, and another vehicle is partially visible in the foreground. The sky is clear, indicating good weather conditions."
+  },
+  {
+    "video_id": "004071a4-4e8a363a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-4e8a363a.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.663147229114971,
+    "student_description": "The image shows a multi-lane highway with several cars in both directions. The road is clear, with no immediate hazards visible. The sky is clear and blue, indicating good weather conditions. There are no pedestrians or cyclists visible in the image. The vehicles appear to be moving at a steady pace, following the flow of traffic. The overall traffic situation seems calm and orderly."
+  },
+  {
+    "video_id": "004071a4-4e8a363a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-4e8a363a.mov",
+    "frame_index": 403,
+    "timestamp_sec": 13.359444444444444,
+    "student_description": "The image shows a multi-lane road with several cars in various lanes. The vehicles appear to be moving forward, with some cars ahead of others. There is no immediate indication of any traffic congestion or significant delays. The road is well-maintained, and there are no visible hazards such as potholes or debris. The weather appears clear, suggesting good visibility for drivers. No pedestrians or cyclists are visible in the image."
+  },
+  {
+    "video_id": "004071a4-4e8a363a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-4e8a363a.mov",
+    "frame_index": 604,
+    "timestamp_sec": 20.022591673559415,
+    "student_description": "The image shows a multi-lane highway with several cars in various lanes. The road is clear of significant hazards, but there are no immediate signs of congestion or accidents. The vehicles appear to be moving at a steady pace, following the flow of traffic. There are no pedestrians or cyclists visible in the image. The weather appears clear, with no indication of adverse conditions affecting visibility. The overall traffic situation seems orderly, with drivers maintaining a safe distance from each other."
+  },
+  {
+    "video_id": "004071a4-4e8a363a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-4e8a363a.mov",
+    "frame_index": 806,
+    "timestamp_sec": 26.718888888888888,
+    "student_description": "The image shows a multi-lane highway with clear lane markings. Several vehicles are present, including cars and trucks. The road appears to be well-maintained, with no immediate hazards visible. The sky is clear, suggesting good weather conditions for driving. There are no immediate signs of congestion or accidents in the immediate area. The overall traffic seems to be moving smoothly, with vehicles maintaining a safe distance from each other."
+  },
+  {
+    "video_id": "004071a4-4e8a363a",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-4e8a363a.mov",
+    "frame_index": 1007,
+    "timestamp_sec": 33.38203611800386,
+    "student_description": "The image shows a clear, sunny day with a blue sky. The road is wide and appears to be in good condition. There are no immediate hazards visible on the road. The traffic seems to be moving smoothly without any congestion or accidents. The road has multiple lanes, and there are no signs of construction or roadwork. The overall traffic situation looks safe and orderly."
+  },
+  {
+    "video_id": "004071a4-a45d905f",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-a45d905f.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.699444904722452,
+    "student_description": "The image shows a street scene with a clear blue sky and a few clouds. There is a stop sign on the right side of the road, and a building with a sign that reads \"Ewell.\" The street appears to be relatively quiet with a few parked cars and a few pedestrians visible in the distance. The road is clear, and there are no immediate hazards or obstacles. The overall atmosphere suggests a calm, suburban neighborhood."
+  },
+  {
+    "video_id": "004071a4-a45d905f",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-a45d905f.mov",
+    "frame_index": 402,
+    "timestamp_sec": 13.398889809444904,
+    "student_description": "The image shows a street scene with several cars parked along the side of the road. A black SUV is parked in front of a white van, which is positioned behind another vehicle. The street appears to be relatively clear, with no immediate signs of congestion or accidents. The sky is clear, suggesting good weather conditions. There are no visible pedestrians or other significant traffic hazards in the immediate area."
+  },
+  {
+    "video_id": "004071a4-a45d905f",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-a45d905f.mov",
+    "frame_index": 603,
+    "timestamp_sec": 20.098334714167358,
+    "student_description": "The image shows a street with multiple cars parked along both sides of the road. The vehicles include a black SUV, a white van, and several other cars. There is a clear view of the road ahead, which appears to be relatively clear except for the parked cars. The sky is blue, indicating it is daytime. There are no immediate signs of congestion or accidents in the visible area."
+  },
+  {
+    "video_id": "004071a4-a45d905f",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-a45d905f.mov",
+    "frame_index": 804,
+    "timestamp_sec": 26.79777961888981,
+    "student_description": "The image shows a busy street with multiple cars and trucks parked along both sides of the road. The vehicles appear to be stationary, suggesting a traffic jam or a stop-and-go pattern. There is no visible movement in the immediate foreground, indicating that the vehicles are not actively moving. The sky is clear and blue, indicating good weather conditions. The scene lacks any immediate signs of an accident or significant disruption in traffic flow."
+  },
+  {
+    "video_id": "004071a4-a45d905f",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-a45d905f.mov",
+    "frame_index": 1005,
+    "timestamp_sec": 33.49722452361226,
+    "student_description": "The image shows a busy street with multiple vehicles, including cars and trucks, parked along both sides of the road. The scene appears to be in a residential area with houses visible in the background. The sky is clear and blue, indicating good weather conditions. There are no immediate signs of congestion or accidents, but the presence of several vehicles suggests typical urban traffic flow."
+  },
+  {
+    "video_id": "004071a4-ef4bf541",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-ef4bf541.mov",
+    "frame_index": 202,
+    "timestamp_sec": 6.703611111111112,
+    "student_description": "The image shows a busy urban intersection with multiple lanes of traffic. A white SUV is stopped at a red light, while a white sedan is stopped behind it. To the right, a pedestrian is crossing the street near a crosswalk sign. The sky is clear and blue, indicating good weather conditions. There are no immediate hazards visible in the image."
+  },
+  {
+    "video_id": "004071a4-ef4bf541",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-ef4bf541.mov",
+    "frame_index": 404,
+    "timestamp_sec": 13.407222222222224,
+    "student_description": "The image shows a street with a clear view of the road ahead. There is a \"Do Not Enter\" sign on the left side of the road, indicating that vehicles should not turn or enter the intersection from that direction. The road appears to be wide and well-maintained, with no immediate hazards visible in the immediate vicinity. The sky is clear, suggesting good weather conditions. There are no other vehicles or pedestrians visible in the image."
+  },
+  {
+    "video_id": "004071a4-ef4bf541",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-ef4bf541.mov",
+    "frame_index": 606,
+    "timestamp_sec": 20.110833333333336,
+    "student_description": "The image shows a busy urban street with multiple lanes of traffic. Several cars are parked along the sides of the road, and a few vehicles are moving in both directions. There is a pedestrian crossing sign visible on the right side of the road, indicating a designated area for crossing. The sky is clear, suggesting good weather conditions. The overall scene depicts typical city traffic with no immediate hazards or congestion issues."
+  },
+  {
+    "video_id": "004071a4-ef4bf541",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-ef4bf541.mov",
+    "frame_index": 808,
+    "timestamp_sec": 26.814444444444447,
+    "student_description": "The image shows a busy urban street with multiple lanes of traffic. Several cars are parked along the side of the road, and a few are moving in both directions. There is a pedestrian crossing sign indicating a crosswalk ahead. The sky is clear and blue, suggesting good weather conditions. The overall scene depicts typical city traffic with some vehicles stopped at a red light."
+  },
+  {
+    "video_id": "004071a4-ef4bf541",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/004071a4-ef4bf541.mov",
+    "frame_index": 1010,
+    "timestamp_sec": 33.518055555555556,
+    "student_description": "The image shows a busy urban street with multiple lanes of traffic. Several cars are parked along the sides of the road, and a few vehicles are moving in both directions. The traffic appears to be moderately congested, with no immediate signs of an accident or significant disruption. The road is lined with buildings, and there are no visible pedestrians or cyclists in the immediate vicinity. The overall scene suggests typical city traffic conditions during what seems to be daytime hours."
+  },
+  {
+    "video_id": "00417c23-220bbc98",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00417c23-220bbc98.mov",
+    "frame_index": 201,
+    "timestamp_sec": 6.679789256198347,
+    "student_description": "The image shows a multi-lane highway with several cars in various lanes. The vehicles appear to be moving forward, with some cars ahead having their brake lights on, indicating they might be slowing down or stopping. There is no immediate indication of an accident or significant traffic congestion. The road is well-maintained, and there are no visible hazards in the immediate vicinity. The weather appears clear, and the time of day is not clearly discernible from the image."
+  },
+  {
+    "video_id": "00417c23-220bbc98",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00417c23-220bbc98.mov",
+    "frame_index": 403,
+    "timestamp_sec": 13.39281129476584,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. Several cars are visible, including a white sedan in the foreground and a dark-colored vehicle ahead. The road is illuminated by streetlights, and there are no immediate hazards visible. The traffic appears to be moving at a moderate speed, and there are no pedestrians or cyclists in sight. The overall scene suggests a typical evening commute with no immediate issues."
+  },
+  {
+    "video_id": "00417c23-220bbc98",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00417c23-220bbc98.mov",
+    "frame_index": 605,
+    "timestamp_sec": 20.105833333333333,
+    "student_description": "The image shows a nighttime street scene with multiple cars stopped in a traffic jam. The vehicles' brake lights are illuminated, indicating that they are stationary. There is a yellow right-turn sign visible on the left side of the road, suggesting a nearby intersection or turn lane. The sky is dark, indicating it is either early morning or late evening. The overall traffic situation appears congested, with no clear signs of movement or significant changes in the arrangement of the vehicles."
+  },
+  {
+    "video_id": "00417c23-220bbc98",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00417c23-220bbc98.mov",
+    "frame_index": 806,
+    "timestamp_sec": 26.78562258953168,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. Several cars are visible, including a white sedan in the foreground with its brake lights on, indicating it is stopped or slowing down. Another car is ahead, also with its brake lights illuminated. The street is lined with trees and buildings, and there are no immediate signs of an accident or significant hazard. The overall traffic appears to be moving slowly, possibly due to congestion or a red light further ahead."
+  },
+  {
+    "video_id": "00417c23-220bbc98",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00417c23-220bbc98.mov",
+    "frame_index": 1008,
+    "timestamp_sec": 33.49864462809917,
+    "student_description": "The image shows a busy urban street at dusk, with multiple lanes of traffic. Several cars are stopped or moving slowly, indicating heavy traffic. The road is lined with trees and streetlights, and there are no immediate hazards visible in the immediate vicinity. The sky is darkening, suggesting it is either early morning or late evening. There are no pedestrians visible in the image."
+  },
+  {
+    "video_id": "00423717-0ef3c8dc",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00423717-0ef3c8dc.mov",
+    "frame_index": 200,
+    "timestamp_sec": 6.671388888888888,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. A white SUV is ahead, slightly to the left, with its brake lights on, indicating it may be slowing down or stopping. Several other vehicles are visible in the distance, including a white truck on the right side of the road. The street is well-lit by streetlights, and there are no immediate hazards visible in the immediate vicinity. The overall traffic appears to be moving at a moderate pace."
+  },
+  {
+    "video_id": "00423717-0ef3c8dc",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00423717-0ef3c8dc.mov",
+    "frame_index": 400,
+    "timestamp_sec": 13.342777777777776,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. Several cars are visible, including a white sedan in the left lane and a silver sedan in the right lane. The road is illuminated by streetlights, and there are no immediate hazards visible. The traffic appears to be moving at a moderate speed. There are no pedestrians or cyclists visible in the image."
+  },
+  {
+    "video_id": "00423717-0ef3c8dc",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00423717-0ef3c8dc.mov",
+    "frame_index": 600,
+    "timestamp_sec": 20.014166666666664,
+    "student_description": "The image shows a nighttime urban street scene with multiple lanes of traffic. Several cars are stopped at a red traffic light, indicating a stop-and-go traffic pattern. The road is well-lit by streetlights, and there are no immediate hazards visible in the immediate vicinity. The overall traffic appears to be moving slowly due to the red light."
+  },
+  {
+    "video_id": "00423717-0ef3c8dc",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00423717-0ef3c8dc.mov",
+    "frame_index": 800,
+    "timestamp_sec": 26.685555555555553,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. The road is illuminated by streetlights, and there are no visible vehicles in the immediate foreground. The traffic lights ahead are red, indicating that vehicles must stop. There are no pedestrians or other vehicles visible in the image. The overall scene suggests a quiet, well-lit street at night with no immediate traffic hazards."
+  },
+  {
+    "video_id": "00423717-0ef3c8dc",
+    "video_path": "/kaggle/input/datasets/robikscube/driving-video-with-object-tracking/bdd100k_videos_train_00/bdd100k/videos/train/00423717-0ef3c8dc.mov",
+    "frame_index": 1000,
+    "timestamp_sec": 33.356944444444444,
+    "student_description": "The image shows a nighttime urban street with multiple lanes of traffic. The road is illuminated by streetlights, and there are no visible vehicles in the immediate vicinity. The traffic lights ahead are red, indicating that vehicles must stop. There are no pedestrians or other vehicles present in the scene. The overall traffic situation appears to be clear, with no immediate hazards detected."
+  }
+]
